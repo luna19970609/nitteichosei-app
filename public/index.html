@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日程調整アプリ</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>📅 日程調整アプリ</h1>
+    <p class="subtitle">候補日を入れて、URLを共有するだけ</p>
+  </header>
+
+  <main>
+    <form id="create-form" class="card">
+      <h2>新しいイベントを作成</h2>
+
+      <label>
+        <span class="label">タイトル <em>*</em></span>
+        <input type="text" id="title" maxlength="200" required placeholder="例: 4月の定例ミーティング" />
+      </label>
+
+      <label>
+        <span class="label">説明（任意）</span>
+        <textarea id="description" rows="3" maxlength="2000" placeholder="場所や議題など"></textarea>
+      </label>
+
+      <fieldset>
+        <legend>候補日 <em>*</em></legend>
+        <p class="hint">日時を1行ずつ追加。日付選択でもテキストでもOK。</p>
+        <div id="candidates"></div>
+        <div class="row-buttons">
+          <button type="button" id="add-candidate">+ 候補を追加</button>
+          <button type="button" id="add-date-range">+ 連続日を追加</button>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="primary">イベントを作成</button>
+    </form>
+  </main>
+
+  <script src="/index.js"></script>
+</body>
+</html>

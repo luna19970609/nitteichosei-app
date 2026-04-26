@@ -1,0 +1,9 @@
+node_modules/
+.netlify/
+.env
+.env.*
+data.json
+deno.lock
+*.log
+.DS_Store
+Thumbs.db
